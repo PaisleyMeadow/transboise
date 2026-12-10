@@ -4,11 +4,6 @@ description = "Trans-friendly resources in the Treasure Valley area."
 keywords = ["resources", "hrt", "hormones", "doctors", "therapists", "dentists", "art", "housing", "rent", "support", "help", "need help", "surgery", "gender affirming care", "access gender affirming care", "trans healthcare", "trans healthcare in idaho", "reproductive healthcare", "general needs", "idaho", "trans in idaho", "trans surgery", "trans surgeons"]
 +++
 
-# Trans Secret Santa 2026
-#### Sign-up forms close December 4th.
-### [Gift Recipient Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSciy3r0qS2oHVNEu06SlPstdEZehpOe1_OpiyWUyU05ELY0pQ/viewform?usp=dialog)   
-### [Gift Giver Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSfOdNoQ621iqia5NrMiMcEPOXlb514SbWm-BBMsbLDELwVvbg/viewform?usp=dialog)  
-
 # BTC Request Forms  
 #### Request aid from the Collective.  
 Reach out with any questions, or for requests that don't fit our existing forms.  
@@ -20,6 +15,11 @@ Request to use the BTC-supplied fund to purchase second-hand clothing at the que
 Submit a request to get reimbursed for HRT and related costs, or request financial aid if you cannot pay out-of-pocket.   
 ### [[currently closed] Fall 2026 Gender-Affirming Surgery Grant Application](https://www.jotform.com/form/262137755432054)
 This grant was open from August 7th to September 27th 2026. Keep an eye on our website or socials to hear about the next cycle!
+
+# Trans Secret Santa 2026 [sign-ups closed]
+#### Sign-up forms closed December 4th. Check back next year, as we hope to keep this running as an annual program!
+### [Gift Recipient Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSciy3r0qS2oHVNEu06SlPstdEZehpOe1_OpiyWUyU05ELY0pQ/viewform?usp=dialog)   
+### [Gift Giver Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLSfOdNoQ621iqia5NrMiMcEPOXlb514SbWm-BBMsbLDELwVvbg/viewform?usp=dialog)  
 
 # Healthcare
 #### Options to access gender-affirming care and other medical services from trans-friendly providers.
